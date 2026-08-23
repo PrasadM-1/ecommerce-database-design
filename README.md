@@ -20,3 +20,24 @@ This project demonstrates backend engineering skills through the creation of a n
 * `data.sql`: Populates the database with realistic sample data.
 * `queries.sql`: Contains the advanced business intelligence queries.
 * `er_diagram.png`: Visual representation of the database schema.
+
+## Database Architecture & Execution
+
+### ER Diagram
+![Database Schema](er_diagram.png)
+
+### Live Query & Trigger Execution
+
+
+https://github.com/user-attachments/assets/6ae47dd9-5302-4d5f-a0eb-9566d6e9026e
+
+
+
+### Code Snippet
+<img width="1470" height="956" alt="VSCode_sc" src="https://github.com/user-attachments/assets/1e737f1e-7a13-4b0b-8323-5948ad94b98a" />
+
+
+
+
+
+
